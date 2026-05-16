@@ -1,2 +1,4 @@
 # NormalLLM
-Code used for Normal LLM Training. 
+
+LLM training code used to showcase the difference between my models and a normal LLM.
+Please Note: This is a normal LLM. Not the enhanced version.
